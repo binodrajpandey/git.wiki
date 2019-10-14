@@ -1,4 +1,4 @@
-** Basic Commands**
+**Basic Commands**
 1. Initialize git
 ```console
 git init
