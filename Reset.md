@@ -6,4 +6,7 @@
  git push origin a
 ```
 
-This method will increase the number of commits.
+This method will increase the number of commits. 
+
+### Method 2 multiple commits
+git revert --abort
