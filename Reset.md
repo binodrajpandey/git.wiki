@@ -9,4 +9,7 @@
 This method will increase the number of commits. 
 
 ### Method 2 multiple commits
-git revert --abort
+```console
+git reset --soft HEAD~3
+git push -f origin a
+```
